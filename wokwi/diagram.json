@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "author": "Anupam Santra",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-acs712",
+      "id": "acs1",
+      "top": 220,
+      "left": 0,
+      "attrs": { "sensitivity": "0.066" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 220,
+      "left": 340,
+      "attrs": { "label": "Load Simulator" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 380,
+      "left": 0,
+      "attrs": { "color": "green", "label": "Normal" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 380,
+      "left": 80,
+      "attrs": { "color": "red", "label": "Alert" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 380,
+      "left": 170,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 310,
+      "left": 0,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 310,
+      "left": 80,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    ["esp:GND.1",   "acs1:GND",   "black",  []],
+    ["esp:3V3",     "acs1:VCC",   "red",    []],
+    ["acs1:OUT",    "esp:34",     "green",  []],
+    ["esp:GND.2",   "pot1:GND",   "black",  []],
+    ["esp:3V3",     "pot1:VCC",   "red",    []],
+    ["pot1:SIG",    "esp:35",     "orange", []],
+    ["esp:2",       "r1:1",       "lime",   []],
+    ["r1:2",        "led1:A",     "lime",   []],
+    ["led1:K",      "esp:GND.3",  "black",  []],
+    ["esp:4",       "r2:1",       "red",    []],
+    ["r2:2",        "led2:A",     "red",    []],
+    ["led2:K",      "esp:GND.4",  "black",  []],
+    ["esp:5",       "bz1:1",      "purple", []],
+    ["bz1:2",       "esp:GND.5",  "black",  []]
+  ],
+  "dependencies": {}
+}

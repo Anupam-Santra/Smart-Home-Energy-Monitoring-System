@@ -1,0 +1,24 @@
+# Smart Home Energy Monitoring System
+# Python Dependencies
+# Author: Anupam Santra
+# Tested with: Python 3.14+
+#
+# Install with: pip install -r requirements.txt
+
+# Dashboard & Visualization
+dash>=4.0.0
+plotly>=6.0.0
+
+# Data handling
+pandas>=3.0.0
+numpy>=2.2.0
+
+# PDF Report Generation
+reportlab>=4.4.0
+
+# Image processing (circuit diagram)
+Pillow>=12.0.0
+matplotlib>=3.10.0
+
+# Utilities
+python-dateutil>=2.9.0

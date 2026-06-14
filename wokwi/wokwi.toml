@@ -1,0 +1,9 @@
+[wokwi]
+version = 1
+elf = arduino_code/energy_monitor.ino
+firmware = arduino_code/energy_monitor.ino
+
+# Smart Home Energy Monitoring System
+# Author: Anupam Santra
+# To use: paste diagram.json into https://wokwi.com/projects/new/esp32
+# and upload energy_monitor.ino as the sketch.
